@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="DepotFlow AI by NOFA — warehouse and cold-storage operations prototype."
+  >
+  <title>DepotFlow AI | NOFA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <aside>
+    <div class="brand">
+      <span class="logo">▦</span>
+      DepotFlow<span class="ai">AI</span>
+    </div>
+
+    <p class="tag">EVERY CASE. EVERY PICKUP.</p>
+
+    <nav id="nav" aria-label="Main navigation"></nav>
+
+    <div class="sidefoot">
+      A NOFA AI Factory™ prototype<br>
+      <small>Independent warehouse operations</small>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <div>
+        <span class="eyebrow">NORTH HARBOR • DEMO FACILITY</span>
+        <div class="context">Cold storage &amp; distribution</div>
+      </div>
+
+      <select id="role" aria-label="View as">
+        <option>Warehouse / Dispatch</option>
+        <option>Driver</option>
+        <option>Market Manager</option>
+        <option>Supervisor</option>
+      </select>
+    </header>
+
+    <div class="demo">
+      Interactive prototype · Fictional data · Saved on this device ·
+      No live messages, payments or API calls
+    </div>
+
+    <section id="app" aria-label="Operations workspace"></section>
+  </main>
+
+  <dialog id="modal">
+    <div id="modalbody"></div>
+
+    <button
+      type="button"
+      class="secondary"
+      onclick="document.querySelector('#modal').close()"
+    >
+      Close
+    </button>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+
+  <noscript>
+    Please enable JavaScript to use the DepotFlow AI prototype.
+  </noscript>
+
+  <!-- Load the application before Judy. -->
+  <script src="app.js"></script>
+  <script src="judy.js"></script>
+</body>
+</html>
